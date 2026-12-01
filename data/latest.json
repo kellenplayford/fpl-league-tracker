@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "mode": "official",
-  "generated_at": "2026-12-01T02:16:07.325429+00:00",
+  "generated_at": "2026-12-01T10:30:57.150771+00:00",
   "snapshot_date": "2026-11-30",
   "gameweek": 12,
   "leagues": [
@@ -15,7 +15,7 @@
           "manager_name": "Libby Masters",
           "team_name": "MoreCherkiMrChandler",
           "league_position": 1,
-          "previous_league_position": 1,
+          "previous_league_position": 3,
           "gameweek_points": 71,
           "total_points": 804,
           "overall_rank": 45884,
@@ -329,7 +329,7 @@
           "manager_name": "Tim Part",
           "team_name": "Partizan Idiot",
           "league_position": 3,
-          "previous_league_position": 3,
+          "previous_league_position": 1,
           "gameweek_points": 49,
           "total_points": 796,
           "overall_rank": 75175,
@@ -486,7 +486,7 @@
           "manager_name": "Chris Saunders",
           "team_name": "Haven\u2019t Got A Kalou",
           "league_position": 4,
-          "previous_league_position": 4,
+          "previous_league_position": 5,
           "gameweek_points": 59,
           "total_points": 785,
           "overall_rank": 139211,
@@ -643,7 +643,7 @@
           "manager_name": "Rob Grand",
           "team_name": "On me head Son",
           "league_position": 5,
-          "previous_league_position": 5,
+          "previous_league_position": 4,
           "gameweek_points": 40,
           "total_points": 772,
           "overall_rank": 254413,
@@ -800,7 +800,7 @@
           "manager_name": "David Saunders",
           "team_name": "Reece\u2019s Set Pieces",
           "league_position": 6,
-          "previous_league_position": 6,
+          "previous_league_position": 7,
           "gameweek_points": 51,
           "total_points": 767,
           "overall_rank": 314819,
@@ -957,7 +957,7 @@
           "manager_name": "Brogan O-Grady",
           "team_name": "sch\u00e4rloydbysch\u00e4rloyd",
           "league_position": 7,
-          "previous_league_position": 7,
+          "previous_league_position": 6,
           "gameweek_points": 47,
           "total_points": 766,
           "overall_rank": 329894,
@@ -1114,7 +1114,7 @@
           "manager_name": "Stuart F",
           "team_name": "Ran out of time",
           "league_position": 8,
-          "previous_league_position": 8,
+          "previous_league_position": 9,
           "gameweek_points": 54,
           "total_points": 743,
           "overall_rank": 751100,
@@ -1271,7 +1271,7 @@
           "manager_name": "Thomas Cristofani",
           "team_name": "Bacuna Mateta",
           "league_position": 9,
-          "previous_league_position": 9,
+          "previous_league_position": 8,
           "gameweek_points": 42,
           "total_points": 734,
           "overall_rank": 976062,
@@ -1741,7 +1741,7 @@
           "entry_id": 3514357,
           "manager_name": "Tom Patterson",
           "team_name": "full metal jacquet",
-          "league_position": 11,
+          "league_position": 12,
           "previous_league_position": 12,
           "gameweek_points": 50,
           "total_points": 717,
@@ -2370,7 +2370,7 @@
           "manager_name": "Jonny Billing",
           "team_name": "McGinn & Tonic",
           "league_position": 16,
-          "previous_league_position": 16,
+          "previous_league_position": 17,
           "gameweek_points": 54,
           "total_points": 696,
           "overall_rank": 2338852,
@@ -2523,10 +2523,167 @@
           ]
         },
         {
+          "entry_id": 2765608,
+          "manager_name": "Luke Johnson",
+          "team_name": "MeMyselfNdiaye",
+          "league_position": 17,
+          "previous_league_position": 16,
+          "gameweek_points": 38,
+          "total_points": 683,
+          "overall_rank": 2919571,
+          "gameweek_rank": 8586558,
+          "points_on_bench": 12,
+          "transfers": 0,
+          "transfer_cost": 0,
+          "team_value": 102.0,
+          "bank": 1.1,
+          "active_chip": null,
+          "captain": "Isak",
+          "vice_captain": "Rogers",
+          "automatic_subs": [],
+          "squad": [
+            {
+              "element_id": 1,
+              "player": "Raya",
+              "position": 1,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 115,
+              "player": "De Cuyper",
+              "position": 2,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 31,
+              "player": "Konsa",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 362,
+              "player": "Jacquet",
+              "position": 4,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 4
+            },
+            {
+              "element_id": 237,
+              "player": "Ndiaye",
+              "position": 5,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 40,
+              "player": "Rogers",
+              "position": 6,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 2
+            },
+            {
+              "element_id": 68,
+              "player": "Tavernier",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 427,
+              "player": "Mbeumo",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 9,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 9
+            },
+            {
+              "element_id": 379,
+              "player": "Isak",
+              "position": 10,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 166,
+              "player": "N.Jackson",
+              "position": 11,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 250,
+              "player": "Leno",
+              "position": 12,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 449,
+              "player": "Hall",
+              "position": 13,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 586,
+              "player": "Mendy",
+              "position": 14,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 51,
+              "player": "George Hemmings",
+              "position": 15,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            }
+          ]
+        },
+        {
           "entry_id": 5257077,
           "manager_name": "Ilya Baxter",
           "team_name": "Norti FC",
-          "league_position": 17,
+          "league_position": 18,
           "previous_league_position": 18,
           "gameweek_points": 43,
           "total_points": 683,
@@ -2683,163 +2840,6 @@
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 1
-            }
-          ]
-        },
-        {
-          "entry_id": 2765608,
-          "manager_name": "Luke Johnson",
-          "team_name": "MeMyselfNdiaye",
-          "league_position": 17,
-          "previous_league_position": 17,
-          "gameweek_points": 38,
-          "total_points": 683,
-          "overall_rank": 2919571,
-          "gameweek_rank": 8586558,
-          "points_on_bench": 12,
-          "transfers": 0,
-          "transfer_cost": 0,
-          "team_value": 102.0,
-          "bank": 1.1,
-          "active_chip": null,
-          "captain": "Isak",
-          "vice_captain": "Rogers",
-          "automatic_subs": [],
-          "squad": [
-            {
-              "element_id": 1,
-              "player": "Raya",
-              "position": 1,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 115,
-              "player": "De Cuyper",
-              "position": 2,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 31,
-              "player": "Konsa",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 1
-            },
-            {
-              "element_id": 362,
-              "player": "Jacquet",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 4
-            },
-            {
-              "element_id": 237,
-              "player": "Ndiaye",
-              "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 1
-            },
-            {
-              "element_id": 40,
-              "player": "Rogers",
-              "position": 6,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 2
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 10
-            },
-            {
-              "element_id": 427,
-              "player": "Mbeumo",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 1
-            },
-            {
-              "element_id": 411,
-              "player": "Haaland",
-              "position": 9,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 9
-            },
-            {
-              "element_id": 379,
-              "player": "Isak",
-              "position": 10,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 166,
-              "player": "N.Jackson",
-              "position": 11,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 250,
-              "player": "Leno",
-              "position": 12,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 449,
-              "player": "Hall",
-              "position": 13,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 10
-            },
-            {
-              "element_id": 586,
-              "player": "Mendy",
-              "position": 14,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 0
-            },
-            {
-              "element_id": 51,
-              "player": "George Hemmings",
-              "position": 15,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 0
             }
           ]
         },
@@ -3829,7 +3829,7 @@
           "manager_name": "Joseph Latham",
           "team_name": "Not Too Xabi",
           "league_position": 4,
-          "previous_league_position": 4,
+          "previous_league_position": 5,
           "gameweek_points": 64,
           "total_points": 674,
           "overall_rank": 3379635,
@@ -3986,7 +3986,7 @@
           "manager_name": "Mhairi Playford-Brown",
           "team_name": "Calafiorinia Dreamin",
           "league_position": 5,
-          "previous_league_position": 5,
+          "previous_league_position": 4,
           "gameweek_points": 44,
           "total_points": 668,
           "overall_rank": 3651188,
@@ -4651,5 +4651,7 @@
         }
       ]
     }
-  ]
+  ],
+  "finalised_at": "2026-12-01T10:30:57.150771+00:00",
+  "finalisation": "post-10:30 official FPL refresh"
 }
