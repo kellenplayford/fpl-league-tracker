@@ -4389,7 +4389,7 @@
     },
     {
       "date": "2026-12-03",
-      "source": "automatic-overnight-snapshot",
+      "source": "automatic-morning-finalisation",
       "leagues": {
         "37546": {
           "league_name": "Sexy Pickford",
@@ -4414,7 +4414,7 @@
           "leader_entry_id": 597770,
           "leader_manager": "Daniel Richmond",
           "leader_team": "Sound of the Tzolis",
-          "leader_points": 867,
+          "leader_points": 868,
           "leader_overall_rank": 18751,
           "leader_count": 1,
           "leaders": [
@@ -4422,7 +4422,7 @@
               "entry_id": 597770,
               "manager": "Daniel Richmond",
               "team": "Sound of the Tzolis",
-              "points": 867,
+              "points": 868,
               "overall_rank": 18751
             }
           ]
