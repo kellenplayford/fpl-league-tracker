@@ -4764,6 +4764,48 @@
           ]
         }
       }
+    },
+    {
+      "date": "2026-12-12",
+      "source": "automatic-overnight-snapshot",
+      "leagues": {
+        "37546": {
+          "league_name": "Sexy Pickford",
+          "leader_entry_id": 710691,
+          "leader_manager": "Tim Part",
+          "leader_team": "Partizan Idiot",
+          "leader_points": 950,
+          "leader_overall_rank": 20131,
+          "leader_count": 1,
+          "leaders": [
+            {
+              "entry_id": 710691,
+              "manager": "Tim Part",
+              "team": "Partizan Idiot",
+              "points": 950,
+              "overall_rank": 20131
+            }
+          ]
+        },
+        "118082": {
+          "league_name": "The Battle Continues...",
+          "leader_entry_id": 597770,
+          "leader_manager": "Daniel Richmond",
+          "leader_team": "Sound of the Tzolis",
+          "leader_points": 927,
+          "leader_overall_rank": 75515,
+          "leader_count": 1,
+          "leaders": [
+            {
+              "entry_id": 597770,
+              "manager": "Daniel Richmond",
+              "team": "Sound of the Tzolis",
+              "points": 927,
+              "overall_rank": 75515
+            }
+          ]
+        }
+      }
     }
   ],
   "days_top": {
@@ -4781,7 +4823,7 @@
         "longest_streak": 7
       },
       "710691": {
-        "days_top": 61,
+        "days_top": 62,
         "longest_streak": 20
       },
       "182007": {
@@ -4803,7 +4845,7 @@
         "longest_streak": 40
       },
       "597770": {
-        "days_top": 68,
+        "days_top": 69,
         "longest_streak": 32
       },
       "2969751": {
