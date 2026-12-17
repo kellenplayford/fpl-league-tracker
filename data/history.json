@@ -4956,30 +4956,30 @@
     },
     {
       "date": "2026-12-16",
-      "source": "automatic-overnight-snapshot",
+      "source": "automatic-morning-finalisation",
       "leagues": {
         "37546": {
           "league_name": "Sexy Pickford",
-          "leader_entry_id": 2387947,
-          "leader_manager": "Libby Masters",
-          "leader_team": "MoreCherkiMrChandler",
+          "leader_entry_id": 710691,
+          "leader_manager": "Tim Part",
+          "leader_team": "Partizan Idiot",
           "leader_points": 994,
-          "leader_overall_rank": 16972,
+          "leader_overall_rank": 16706,
           "leader_count": 2,
           "leaders": [
-            {
-              "entry_id": 2387947,
-              "manager": "Libby Masters",
-              "team": "MoreCherkiMrChandler",
-              "points": 994,
-              "overall_rank": 16972
-            },
             {
               "entry_id": 710691,
               "manager": "Tim Part",
               "team": "Partizan Idiot",
               "points": 994,
               "overall_rank": 16706
+            },
+            {
+              "entry_id": 2387947,
+              "manager": "Libby Masters",
+              "team": "MoreCherkiMrChandler",
+              "points": 994,
+              "overall_rank": 16972
             }
           ]
         },
