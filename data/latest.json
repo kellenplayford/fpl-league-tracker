@@ -1,9 +1,9 @@
 {
   "status": "ok",
   "mode": "official",
-  "generated_at": "2026-12-26T10:31:03.335541+00:00",
-  "snapshot_date": "2026-12-25",
-  "gameweek": 16,
+  "generated_at": "2026-12-27T02:16:03.880427+00:00",
+  "snapshot_date": "2026-12-26",
+  "gameweek": 17,
   "leagues": [
     {
       "league_id": 37546,
@@ -15,19 +15,19 @@
           "manager_name": "Libby Masters",
           "team_name": "MoreCherkiMrChandler",
           "league_position": 1,
-          "previous_league_position": 2,
-          "gameweek_points": 92,
-          "total_points": 1086,
-          "overall_rank": 15846,
-          "gameweek_rank": 1189336,
-          "points_on_bench": 25,
-          "transfers": 0,
+          "previous_league_position": 1,
+          "gameweek_points": 55,
+          "total_points": 1141,
+          "overall_rank": 14941,
+          "gameweek_rank": 2482847,
+          "points_on_bench": 21,
+          "transfers": 1,
           "transfer_cost": 0,
-          "team_value": 106.6,
-          "bank": 1.5,
+          "team_value": 107.1,
+          "bank": 0.6,
           "active_chip": null,
           "captain": "Haaland",
-          "vice_captain": "Muharemovi\u0107",
+          "vice_captain": "Thiago",
           "automatic_subs": [],
           "squad": [
             {
@@ -37,7 +37,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 7
             },
             {
               "element_id": 60,
@@ -46,7 +46,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 5
+              "live_points": 4
             },
             {
               "element_id": 115,
@@ -55,7 +55,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
               "element_id": 4,
@@ -64,21 +64,12 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             },
             {
-              "element_id": 334,
-              "player": "Muharemovi\u0107",
+              "element_id": 453,
+              "player": "Barnes",
               "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 6
-            },
-            {
-              "element_id": 480,
-              "player": "Gibbs-White",
-              "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
@@ -87,38 +78,47 @@
             {
               "element_id": 366,
               "player": "Wirtz",
-              "position": 7,
+              "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 1
             },
             {
               "element_id": 124,
               "player": "Gro\u00df",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 9,
+              "position": 7,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 3
             },
             {
+              "element_id": 480,
+              "player": "Gibbs-White",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
               "element_id": 411,
               "player": "Haaland",
-              "position": 10,
+              "position": 9,
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
+            },
+            {
+              "element_id": 106,
+              "player": "Thiago",
+              "position": 10,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 2
             },
             {
               "element_id": 346,
@@ -127,7 +127,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 11
+              "live_points": 2
             },
             {
               "element_id": 496,
@@ -136,25 +136,25 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
-              "element_id": 166,
-              "player": "N.Jackson",
+              "element_id": 334,
+              "player": "Muharemovi\u0107",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
-              "element_id": 453,
-              "player": "Barnes",
+              "element_id": 68,
+              "player": "Tavernier",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 2
             },
             {
               "element_id": 112,
@@ -163,7 +163,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 9
             }
           ]
         },
@@ -172,19 +172,19 @@
           "manager_name": "Tim Part",
           "team_name": "Partizan Idiot",
           "league_position": 2,
-          "previous_league_position": 1,
-          "gameweek_points": 85,
-          "total_points": 1079,
-          "overall_rank": 24485,
-          "gameweek_rank": 2337888,
-          "points_on_bench": 12,
-          "transfers": 2,
+          "previous_league_position": 2,
+          "gameweek_points": 53,
+          "total_points": 1132,
+          "overall_rank": 26119,
+          "gameweek_rank": 3034797,
+          "points_on_bench": 2,
+          "transfers": 1,
           "transfer_cost": 0,
-          "team_value": 103.4,
-          "bank": 1.6,
+          "team_value": 103.8,
+          "bank": 0.6,
           "active_chip": null,
           "captain": "Haaland",
-          "vice_captain": "De Cuyper",
+          "vice_captain": "Wirtz",
           "automatic_subs": [],
           "squad": [
             {
@@ -194,7 +194,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 7
             },
             {
               "element_id": 566,
@@ -203,7 +203,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 10
+              "live_points": 2
             },
             {
               "element_id": 115,
@@ -211,62 +211,62 @@
               "position": 3,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 14
-            },
-            {
-              "element_id": 334,
-              "player": "Muharemovi\u0107",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 10
             },
             {
               "element_id": 60,
               "player": "Hill",
-              "position": 5,
+              "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 5
+              "live_points": 4
             },
             {
               "element_id": 124,
               "player": "Gro\u00df",
-              "position": 6,
+              "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 3
             },
             {
               "element_id": 15,
               "player": "\u00d8degaard",
-              "position": 7,
+              "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 480,
               "player": "Gibbs-White",
-              "position": 8,
+              "position": 7,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 40,
               "player": "Rogers",
-              "position": 9,
+              "position": 8,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
+            },
+            {
+              "element_id": 366,
+              "player": "Wirtz",
+              "position": 9,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 1
             },
             {
               "element_id": 411,
@@ -275,11 +275,11 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
-              "element_id": 79,
-              "player": "Evanilson",
+              "element_id": 106,
+              "player": "Thiago",
               "position": 11,
               "multiplier": 1,
               "is_captain": false,
@@ -296,183 +296,26 @@
               "live_points": 0
             },
             {
-              "element_id": 366,
-              "player": "Wirtz",
+              "element_id": 334,
+              "player": "Muharemovi\u0107",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 166,
-              "player": "N.Jackson",
-              "position": 14,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 173,
               "player": "Thomas",
-              "position": 15,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 4
-            }
-          ]
-        },
-        {
-          "entry_id": 597770,
-          "manager_name": "Daniel Richmond",
-          "team_name": "Sound of the Tzolis",
-          "league_position": 3,
-          "previous_league_position": 3,
-          "gameweek_points": 89,
-          "total_points": 1062,
-          "overall_rank": 61812,
-          "gameweek_rank": 1653220,
-          "points_on_bench": 23,
-          "transfers": 1,
-          "transfer_cost": 0,
-          "team_value": 105.0,
-          "bank": 3.2,
-          "active_chip": null,
-          "captain": "Haaland",
-          "vice_captain": "De Cuyper",
-          "automatic_subs": [],
-          "squad": [
-            {
-              "element_id": 385,
-              "player": "Trafford",
-              "position": 1,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 566,
-              "player": "Silva",
-              "position": 2,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 10
-            },
-            {
-              "element_id": 334,
-              "player": "Muharemovi\u0107",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 504,
-              "player": "Vuskovic",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 115,
-              "player": "De Cuyper",
-              "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 14
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 6,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 40,
-              "player": "Rogers",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 366,
-              "player": "Wirtz",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 124,
-              "player": "Gro\u00df",
-              "position": 9,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 79,
-              "player": "Evanilson",
-              "position": 10,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 411,
-              "player": "Haaland",
-              "position": 11,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 13
-            },
-            {
-              "element_id": 496,
-              "player": "Kinsky",
-              "position": 12,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 166,
-              "player": "N.Jackson",
-              "position": 13,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 453,
-              "player": "Barnes",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 0
             },
             {
-              "element_id": 31,
-              "player": "Konsa",
+              "element_id": 79,
+              "player": "Evanilson",
               "position": 15,
               "multiplier": 0,
               "is_captain": false,
@@ -482,23 +325,23 @@
           ]
         },
         {
-          "entry_id": 40951,
-          "manager_name": "Chris Saunders",
-          "team_name": "Haven\u2019t Got A Kalou",
-          "league_position": 4,
-          "previous_league_position": 4,
-          "gameweek_points": 95,
-          "total_points": 1047,
-          "overall_rank": 123134,
-          "gameweek_rank": 942346,
-          "points_on_bench": 7,
+          "entry_id": 597770,
+          "manager_name": "Daniel Richmond",
+          "team_name": "Sound of the Tzolis",
+          "league_position": 3,
+          "previous_league_position": 3,
+          "gameweek_points": 44,
+          "total_points": 1106,
+          "overall_rank": 99035,
+          "gameweek_rank": 5832923,
+          "points_on_bench": 12,
           "transfers": 2,
           "transfer_cost": 0,
-          "team_value": 104.4,
-          "bank": 2.0,
+          "team_value": 104.8,
+          "bank": 1.2,
           "active_chip": null,
-          "captain": "Haaland",
-          "vice_captain": "De Cuyper",
+          "captain": "Thiago",
+          "vice_captain": "Haaland",
           "automatic_subs": [],
           "squad": [
             {
@@ -508,43 +351,43 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 4,
-              "player": "Gabriel",
-              "position": 2,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             },
             {
               "element_id": 566,
               "player": "Silva",
+              "position": 2,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 504,
+              "player": "Vuskovic",
               "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 8
+            },
+            {
+              "element_id": 115,
+              "player": "De Cuyper",
+              "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 10
             },
             {
-              "element_id": 334,
-              "player": "Muharemovi\u0107",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 115,
-              "player": "De Cuyper",
+              "element_id": 453,
+              "player": "Barnes",
               "position": 5,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 14
+              "is_vice_captain": false,
+              "live_points": 2
             },
             {
               "element_id": 40,
@@ -553,52 +396,52 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
-              "element_id": 68,
-              "player": "Tavernier",
+              "element_id": 366,
+              "player": "Wirtz",
               "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 124,
+              "player": "Gro\u00df",
+              "position": 8,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 3
             },
             {
-              "element_id": 366,
-              "player": "Wirtz",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 124,
-              "player": "Gro\u00df",
+              "element_id": 165,
+              "player": "Jo\u00e3o Pedro",
               "position": 9,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 0
             },
             {
-              "element_id": 411,
-              "player": "Haaland",
+              "element_id": 106,
+              "player": "Thiago",
               "position": 10,
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 2
             },
             {
-              "element_id": 346,
-              "player": "Calvert-Lewin",
+              "element_id": 411,
+              "player": "Haaland",
               "position": 11,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 11
+              "is_vice_captain": true,
+              "live_points": 12
             },
             {
               "element_id": 496,
@@ -607,29 +450,29 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
-              "element_id": 362,
-              "player": "Jacquet",
+              "element_id": 68,
+              "player": "Tavernier",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             },
             {
-              "element_id": 166,
-              "player": "N.Jackson",
+              "element_id": 334,
+              "player": "Muharemovi\u0107",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
-              "element_id": 51,
-              "player": "George Hemmings",
+              "element_id": 31,
+              "player": "Konsa",
               "position": 15,
               "multiplier": 0,
               "is_captain": false,
@@ -642,17 +485,17 @@
           "entry_id": 2336591,
           "manager_name": "Rob Grand",
           "team_name": "On me head Son",
-          "league_position": 5,
-          "previous_league_position": 5,
-          "gameweek_points": 92,
-          "total_points": 1035,
-          "overall_rank": 197024,
-          "gameweek_rank": 1189336,
-          "points_on_bench": 8,
-          "transfers": 0,
+          "league_position": 4,
+          "previous_league_position": 4,
+          "gameweek_points": 66,
+          "total_points": 1101,
+          "overall_rank": 119995,
+          "gameweek_rank": 537442,
+          "points_on_bench": 11,
+          "transfers": 1,
           "transfer_cost": 0,
-          "team_value": 103.5,
-          "bank": 0.0,
+          "team_value": 103.2,
+          "bank": 0.1,
           "active_chip": null,
           "captain": "Haaland",
           "vice_captain": "Isak",
@@ -665,7 +508,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 7
             },
             {
               "element_id": 504,
@@ -674,16 +517,16 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 8
             },
             {
-              "element_id": 566,
-              "player": "Silva",
+              "element_id": 112,
+              "player": "Van Hecke",
               "position": 3,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 10
+              "live_points": 9
             },
             {
               "element_id": 4,
@@ -692,16 +535,16 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             },
             {
-              "element_id": 68,
-              "player": "Tavernier",
+              "element_id": 95,
+              "player": "O.Dango",
               "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 1
             },
             {
               "element_id": 124,
@@ -710,7 +553,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 3
             },
             {
               "element_id": 453,
@@ -719,7 +562,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 2
             },
             {
               "element_id": 366,
@@ -728,7 +571,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 1
             },
             {
               "element_id": 411,
@@ -737,7 +580,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 166,
@@ -746,7 +589,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 9
             },
             {
               "element_id": 379,
@@ -764,7 +607,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
               "element_id": 183,
@@ -773,7 +616,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 31,
@@ -782,37 +625,37 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
-              "element_id": 112,
-              "player": "Van Hecke",
+              "element_id": 566,
+              "player": "Silva",
               "position": 15,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             }
           ]
         },
         {
-          "entry_id": 182007,
-          "manager_name": "David Saunders",
-          "team_name": "Reece\u2019s Set Pieces",
-          "league_position": 6,
-          "previous_league_position": 6,
-          "gameweek_points": 87,
-          "total_points": 1023,
-          "overall_rank": 303593,
-          "gameweek_rank": 1881614,
-          "points_on_bench": 6,
-          "transfers": 0,
+          "entry_id": 40951,
+          "manager_name": "Chris Saunders",
+          "team_name": "Haven\u2019t Got A Kalou",
+          "league_position": 5,
+          "previous_league_position": 5,
+          "gameweek_points": 53,
+          "total_points": 1100,
+          "overall_rank": 126794,
+          "gameweek_rank": 3034797,
+          "points_on_bench": 13,
+          "transfers": 1,
           "transfer_cost": 0,
-          "team_value": 102.6,
-          "bank": 0.8,
+          "team_value": 104.7,
+          "bank": 0.9,
           "active_chip": null,
           "captain": "Haaland",
-          "vice_captain": "De Cuyper",
+          "vice_captain": "Rogers",
           "automatic_subs": [],
           "squad": [
             {
@@ -822,7 +665,164 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 4,
+              "player": "Gabriel",
+              "position": 2,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 362,
+              "player": "Jacquet",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
               "live_points": 2
+            },
+            {
+              "element_id": 115,
+              "player": "De Cuyper",
+              "position": 4,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 566,
+              "player": "Silva",
+              "position": 5,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 40,
+              "player": "Rogers",
+              "position": 6,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 0
+            },
+            {
+              "element_id": 366,
+              "player": "Wirtz",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 124,
+              "player": "Gro\u00df",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 3
+            },
+            {
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 9,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 12
+            },
+            {
+              "element_id": 346,
+              "player": "Calvert-Lewin",
+              "position": 10,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 166,
+              "player": "N.Jackson",
+              "position": 11,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 9
+            },
+            {
+              "element_id": 496,
+              "player": "Kinsky",
+              "position": 12,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 68,
+              "player": "Tavernier",
+              "position": 13,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 334,
+              "player": "Muharemovi\u0107",
+              "position": 14,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 51,
+              "player": "George Hemmings",
+              "position": 15,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            }
+          ]
+        },
+        {
+          "entry_id": 182007,
+          "manager_name": "David Saunders",
+          "team_name": "Reece\u2019s Set Pieces",
+          "league_position": 6,
+          "previous_league_position": 6,
+          "gameweek_points": 62,
+          "total_points": 1085,
+          "overall_rank": 223689,
+          "gameweek_rank": 929463,
+          "points_on_bench": 3,
+          "transfers": 0,
+          "transfer_cost": 0,
+          "team_value": 103.3,
+          "bank": 0.8,
+          "active_chip": null,
+          "captain": "Haaland",
+          "vice_captain": "Palmer",
+          "automatic_subs": [],
+          "squad": [
+            {
+              "element_id": 1,
+              "player": "Raya",
+              "position": 1,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
             },
             {
               "element_id": 115,
@@ -830,26 +830,26 @@
               "position": 2,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 14
-            },
-            {
-              "element_id": 566,
-              "player": "Silva",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
               "is_vice_captain": false,
               "live_points": 10
             },
             {
-              "element_id": 334,
-              "player": "Muharemovi\u0107",
+              "element_id": 112,
+              "player": "Van Hecke",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 9
+            },
+            {
+              "element_id": 362,
+              "player": "Jacquet",
               "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 2
             },
             {
               "element_id": 124,
@@ -858,7 +858,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 3
             },
             {
               "element_id": 154,
@@ -866,8 +866,8 @@
               "position": 6,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 1
+              "is_vice_captain": true,
+              "live_points": 0
             },
             {
               "element_id": 368,
@@ -876,7 +876,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
               "element_id": 480,
@@ -885,7 +885,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 346,
@@ -894,7 +894,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 11
+              "live_points": 2
             },
             {
               "element_id": 411,
@@ -903,7 +903,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 106,
@@ -912,7 +912,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 5
+              "live_points": 2
             },
             {
               "element_id": 251,
@@ -924,22 +924,22 @@
               "live_points": 0
             },
             {
-              "element_id": 362,
-              "player": "Jacquet",
+              "element_id": 566,
+              "player": "Silva",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             },
             {
-              "element_id": 112,
-              "player": "Van Hecke",
+              "element_id": 334,
+              "player": "Muharemovi\u0107",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 1
             },
             {
               "element_id": 212,
@@ -956,17 +956,17 @@
           "entry_id": 3331670,
           "manager_name": "Brogan O-Grady",
           "team_name": "sch\u00e4rloydbysch\u00e4rloyd",
-          "league_position": 6,
+          "league_position": 7,
           "previous_league_position": 7,
-          "gameweek_points": 88,
-          "total_points": 1023,
-          "overall_rank": 303593,
-          "gameweek_rank": 1730384,
-          "points_on_bench": 18,
-          "transfers": 0,
+          "gameweek_points": 61,
+          "total_points": 1084,
+          "overall_rank": 232682,
+          "gameweek_rank": 1161316,
+          "points_on_bench": 28,
+          "transfers": 1,
           "transfer_cost": 0,
-          "team_value": 104.4,
-          "bank": 3.0,
+          "team_value": 104.5,
+          "bank": 1.6,
           "active_chip": null,
           "captain": "Haaland",
           "vice_captain": "Wirtz",
@@ -979,7 +979,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 7
             },
             {
               "element_id": 362,
@@ -988,7 +988,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             },
             {
               "element_id": 566,
@@ -997,7 +997,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 10
+              "live_points": 2
             },
             {
               "element_id": 334,
@@ -1006,7 +1006,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 1
             },
             {
               "element_id": 115,
@@ -1015,7 +1015,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
               "element_id": 480,
@@ -1024,7 +1024,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 366,
@@ -1033,7 +1033,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 6
+              "live_points": 1
             },
             {
               "element_id": 124,
@@ -1042,34 +1042,34 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 9,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
               "live_points": 3
             },
             {
               "element_id": 411,
               "player": "Haaland",
-              "position": 10,
+              "position": 9,
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
-              "element_id": 79,
-              "player": "Evanilson",
-              "position": 11,
+              "element_id": 106,
+              "player": "Thiago",
+              "position": 10,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 2
+            },
+            {
+              "element_id": 166,
+              "player": "N.Jackson",
+              "position": 11,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 9
             },
             {
               "element_id": 496,
@@ -1078,16 +1078,16 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
-              "element_id": 166,
-              "player": "N.Jackson",
+              "element_id": 112,
+              "player": "Van Hecke",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 9
             },
             {
               "element_id": 53,
@@ -1096,16 +1096,173 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 11
+              "live_points": 8
             },
             {
-              "element_id": 112,
-              "player": "Van Hecke",
+              "element_id": 68,
+              "player": "Tavernier",
               "position": 15,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
+              "live_points": 2
+            }
+          ]
+        },
+        {
+          "entry_id": 2037798,
+          "manager_name": "Stuart F",
+          "team_name": "Ran out of time",
+          "league_position": 8,
+          "previous_league_position": 8,
+          "gameweek_points": 60,
+          "total_points": 1038,
+          "overall_rank": 916803,
+          "gameweek_rank": 1761408,
+          "points_on_bench": 8,
+          "transfers": 1,
+          "transfer_cost": 0,
+          "team_value": 105.1,
+          "bank": 2.4,
+          "active_chip": null,
+          "captain": "Thiago",
+          "vice_captain": "Haaland",
+          "automatic_subs": [],
+          "squad": [
+            {
+              "element_id": 496,
+              "player": "Kinsky",
+              "position": 1,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 115,
+              "player": "De Cuyper",
+              "position": 2,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 362,
+              "player": "Jacquet",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 87,
+              "player": "Ajer",
+              "position": 4,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 7
+            },
+            {
+              "element_id": 453,
+              "player": "Barnes",
+              "position": 5,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 40,
+              "player": "Rogers",
+              "position": 6,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 124,
+              "player": "Gro\u00df",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
               "live_points": 3
+            },
+            {
+              "element_id": 366,
+              "player": "Wirtz",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 166,
+              "player": "N.Jackson",
+              "position": 9,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 9
+            },
+            {
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 10,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 12
+            },
+            {
+              "element_id": 106,
+              "player": "Thiago",
+              "position": 11,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 250,
+              "player": "Leno",
+              "position": 12,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 68,
+              "player": "Tavernier",
+              "position": 13,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 60,
+              "player": "Hill",
+              "position": 14,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 4
+            },
+            {
+              "element_id": 449,
+              "player": "Hall",
+              "position": 15,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
             }
           ]
         },
@@ -1113,20 +1270,20 @@
           "entry_id": 1905253,
           "manager_name": "Thomas Cristofani",
           "team_name": "Bacuna Mateta",
-          "league_position": 8,
-          "previous_league_position": 8,
-          "gameweek_points": 85,
-          "total_points": 989,
-          "overall_rank": 800191,
-          "gameweek_rank": 2295123,
-          "points_on_bench": 22,
-          "transfers": 1,
+          "league_position": 9,
+          "previous_league_position": 9,
+          "gameweek_points": 41,
+          "total_points": 1030,
+          "overall_rank": 1046227,
+          "gameweek_rank": 6729088,
+          "points_on_bench": 13,
+          "transfers": 4,
           "transfer_cost": 0,
-          "team_value": 104.6,
-          "bank": 1.2,
+          "team_value": 104.5,
+          "bank": 0.3,
           "active_chip": null,
-          "captain": "Haaland",
-          "vice_captain": "Wirtz",
+          "captain": "O.Dango",
+          "vice_captain": "Haaland",
           "automatic_subs": [],
           "squad": [
             {
@@ -1136,7 +1293,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 504,
@@ -1145,7 +1302,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 8
             },
             {
               "element_id": 115,
@@ -1154,65 +1311,65 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
-            },
-            {
-              "element_id": 566,
-              "player": "Silva",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
               "live_points": 10
             },
             {
               "element_id": 334,
               "player": "Muharemovi\u0107",
-              "position": 5,
+              "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 1
             },
             {
               "element_id": 366,
               "player": "Wirtz",
-              "position": 6,
+              "position": 5,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 6
+              "is_vice_captain": false,
+              "live_points": 1
             },
             {
               "element_id": 124,
               "player": "Gro\u00df",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 8,
+              "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 3
             },
             {
-              "element_id": 411,
-              "player": "Haaland",
-              "position": 9,
+              "element_id": 95,
+              "player": "O.Dango",
+              "position": 7,
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 1
             },
             {
-              "element_id": 379,
-              "player": "Isak",
+              "element_id": 40,
+              "player": "Rogers",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 9,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 12
+            },
+            {
+              "element_id": 106,
+              "player": "Thiago",
               "position": 10,
               "multiplier": 1,
               "is_captain": false,
@@ -1220,8 +1377,8 @@
               "live_points": 2
             },
             {
-              "element_id": 166,
-              "player": "N.Jackson",
+              "element_id": 346,
+              "player": "Calvert-Lewin",
               "position": 11,
               "multiplier": 1,
               "is_captain": false,
@@ -1235,20 +1392,20 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 453,
+              "player": "Barnes",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 2
             },
             {
-              "element_id": 183,
-              "player": "Rudoni",
+              "element_id": 566,
+              "player": "Silva",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
@@ -1256,91 +1413,241 @@
               "live_points": 2
             },
             {
-              "element_id": 453,
-              "player": "Barnes",
+              "element_id": 8,
+              "player": "Calafiori",
               "position": 15,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 0
             }
           ]
         },
         {
-          "entry_id": 361353,
-          "manager_name": "Kellen Playford",
-          "team_name": "Jogo Bonito",
-          "league_position": 9,
-          "previous_league_position": 11,
-          "gameweek_points": 99,
-          "total_points": 978,
-          "overall_rank": 1034047,
-          "gameweek_rank": 577202,
-          "points_on_bench": 6,
+          "entry_id": 5290231,
+          "manager_name": "Adam Kimberley",
+          "team_name": "Goals Akimbo",
+          "league_position": 10,
+          "previous_league_position": 10,
+          "gameweek_points": 64,
+          "total_points": 1027,
+          "overall_rank": 1142309,
+          "gameweek_rank": 862924,
+          "points_on_bench": 0,
           "transfers": 1,
           "transfer_cost": 0,
-          "team_value": 103.4,
-          "bank": 5.0,
-          "active_chip": null,
-          "captain": "Gro\u00df",
-          "vice_captain": "Haaland",
-          "automatic_subs": [
-            {
-              "entry": 361353,
-              "element_in": 453,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
+          "team_value": 101.2,
+          "bank": 0.7,
+          "active_chip": "bboost",
+          "captain": "Haaland",
+          "vice_captain": "Jo\u00e3o Pedro",
+          "automatic_subs": [],
           "squad": [
             {
-              "element_id": 57,
-              "player": "Petrovi\u0107",
+              "element_id": 1,
+              "player": "Raya",
               "position": 1,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 115,
+              "player": "De Cuyper",
+              "position": 2,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 8,
+              "player": "Calafiori",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 469,
+              "player": "N.Williams",
+              "position": 4,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 366,
+              "player": "Wirtz",
+              "position": 5,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 68,
+              "player": "Tavernier",
+              "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 2
             },
             {
-              "element_id": 504,
-              "player": "Vuskovic",
-              "position": 2,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 115,
-              "player": "De Cuyper",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 14
-            },
-            {
-              "element_id": 4,
-              "player": "Gabriel",
-              "position": 4,
+              "element_id": 124,
+              "player": "Gro\u00df",
+              "position": 7,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 3
             },
             {
-              "element_id": 453,
-              "player": "Barnes",
+              "element_id": 480,
+              "player": "Gibbs-White",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 9,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 12
+            },
+            {
+              "element_id": 167,
+              "player": "Delap",
+              "position": 10,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 165,
+              "player": "Jo\u00e3o Pedro",
+              "position": 11,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 0
+            },
+            {
+              "element_id": 496,
+              "player": "Kinsky",
+              "position": 12,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 53,
+              "player": "Manzambi",
+              "position": 13,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 8
+            },
+            {
+              "element_id": 503,
+              "player": "Van de Ven",
+              "position": 14,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 6
+            },
+            {
+              "element_id": 31,
+              "player": "Konsa",
+              "position": 15,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            }
+          ]
+        },
+        {
+          "entry_id": 7188172,
+          "manager_name": "Jonny Billing",
+          "team_name": "McGinn & Tonic",
+          "league_position": 11,
+          "previous_league_position": 12,
+          "gameweek_points": 64,
+          "total_points": 1021,
+          "overall_rank": 1262453,
+          "gameweek_rank": 786931,
+          "points_on_bench": 6,
+          "transfers": 3,
+          "transfer_cost": 0,
+          "team_value": 102.7,
+          "bank": 1.5,
+          "active_chip": null,
+          "captain": "Haaland",
+          "vice_captain": "Jo\u00e3o Pedro",
+          "automatic_subs": [],
+          "squad": [
+            {
+              "element_id": 109,
+              "player": "Verbruggen",
+              "position": 1,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 7
+            },
+            {
+              "element_id": 112,
+              "player": "Van Hecke",
+              "position": 2,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 9
+            },
+            {
+              "element_id": 6,
+              "player": "Saliba",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 115,
+              "player": "De Cuyper",
+              "position": 4,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 95,
+              "player": "O.Dango",
               "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 1
             },
             {
-              "element_id": 68,
-              "player": "Tavernier",
+              "element_id": 124,
+              "player": "Gro\u00df",
               "position": 6,
               "multiplier": 1,
               "is_captain": false,
@@ -1354,7 +1661,164 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 15
+              "live_points": 0
+            },
+            {
+              "element_id": 366,
+              "player": "Wirtz",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 9,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 12
+            },
+            {
+              "element_id": 166,
+              "player": "N.Jackson",
+              "position": 10,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 9
+            },
+            {
+              "element_id": 165,
+              "player": "Jo\u00e3o Pedro",
+              "position": 11,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 0
+            },
+            {
+              "element_id": 1,
+              "player": "Raya",
+              "position": 12,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 453,
+              "player": "Barnes",
+              "position": 13,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 330,
+              "player": "Bogle",
+              "position": 14,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 3
+            },
+            {
+              "element_id": 449,
+              "player": "Hall",
+              "position": 15,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            }
+          ]
+        },
+        {
+          "entry_id": 361353,
+          "manager_name": "Kellen Playford",
+          "team_name": "Jogo Bonito",
+          "league_position": 11,
+          "previous_league_position": 11,
+          "gameweek_points": 43,
+          "total_points": 1021,
+          "overall_rank": 1257442,
+          "gameweek_rank": 6129808,
+          "points_on_bench": 12,
+          "transfers": 2,
+          "transfer_cost": 0,
+          "team_value": 103.4,
+          "bank": 0.6,
+          "active_chip": null,
+          "captain": "B.Fernandes",
+          "vice_captain": "Haaland",
+          "automatic_subs": [],
+          "squad": [
+            {
+              "element_id": 57,
+              "player": "Petrovi\u0107",
+              "position": 1,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 3
+            },
+            {
+              "element_id": 115,
+              "player": "De Cuyper",
+              "position": 2,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 504,
+              "player": "Vuskovic",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 8
+            },
+            {
+              "element_id": 4,
+              "player": "Gabriel",
+              "position": 4,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 8,
+              "player": "Calafiori",
+              "position": 5,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 88,
+              "player": "Kayode",
+              "position": 6,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 6
+            },
+            {
+              "element_id": 124,
+              "player": "Gro\u00df",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 3
             },
             {
               "element_id": 95,
@@ -1363,25 +1827,25 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 7
+              "live_points": 1
             },
             {
-              "element_id": 124,
-              "player": "Gro\u00df",
+              "element_id": 52,
+              "player": "Alysson",
               "position": 9,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 79,
-              "player": "Evanilson",
-              "position": 10,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
+            },
+            {
+              "element_id": 426,
+              "player": "B.Fernandes",
+              "position": 10,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 0
             },
             {
               "element_id": 411,
@@ -1390,7 +1854,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 496,
@@ -1399,25 +1863,25 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 453,
+              "player": "Barnes",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 2
             },
             {
-              "element_id": 112,
-              "player": "Van Hecke",
+              "element_id": 79,
+              "player": "Evanilson",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 1
             },
             {
               "element_id": 224,
@@ -1426,193 +1890,29 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             }
           ]
         },
         {
-          "entry_id": 2037798,
-          "manager_name": "Stuart F",
-          "team_name": "Ran out of time",
-          "league_position": 10,
-          "previous_league_position": 9,
-          "gameweek_points": 78,
-          "total_points": 978,
-          "overall_rank": 1036954,
-          "gameweek_rank": 3527485,
-          "points_on_bench": 29,
-          "transfers": 0,
+          "entry_id": 7054850,
+          "manager_name": "Tim Key",
+          "team_name": "Flying Canary",
+          "league_position": 13,
+          "previous_league_position": 13,
+          "gameweek_points": 52,
+          "total_points": 1001,
+          "overall_rank": 1800662,
+          "gameweek_rank": 3400325,
+          "points_on_bench": 17,
+          "transfers": 2,
           "transfer_cost": 0,
-          "team_value": 104.8,
-          "bank": 1.0,
+          "team_value": 102.0,
+          "bank": 0.0,
           "active_chip": null,
           "captain": "Haaland",
-          "vice_captain": "De Cuyper",
+          "vice_captain": "Thiago",
           "automatic_subs": [],
-          "squad": [
-            {
-              "element_id": 250,
-              "player": "Leno",
-              "position": 1,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 7
-            },
-            {
-              "element_id": 115,
-              "player": "De Cuyper",
-              "position": 2,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 14
-            },
-            {
-              "element_id": 362,
-              "player": "Jacquet",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 60,
-              "player": "Hill",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 5
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 40,
-              "player": "Rogers",
-              "position": 6,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 124,
-              "player": "Gro\u00df",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 366,
-              "player": "Wirtz",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 166,
-              "player": "N.Jackson",
-              "position": 9,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 411,
-              "player": "Haaland",
-              "position": 10,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 13
-            },
-            {
-              "element_id": 379,
-              "player": "Isak",
-              "position": 11,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 496,
-              "player": "Kinsky",
-              "position": 12,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 87,
-              "player": "Ajer",
-              "position": 13,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 453,
-              "player": "Barnes",
-              "position": 14,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 18
-            },
-            {
-              "element_id": 449,
-              "player": "Hall",
-              "position": 15,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 7
-            }
-          ]
-        },
-        {
-          "entry_id": 5290231,
-          "manager_name": "Adam Kimberley",
-          "team_name": "Goals Akimbo",
-          "league_position": 11,
-          "previous_league_position": 10,
-          "gameweek_points": 76,
-          "total_points": 963,
-          "overall_rank": 1415033,
-          "gameweek_rank": 4085293,
-          "points_on_bench": 14,
-          "transfers": 1,
-          "transfer_cost": 0,
-          "team_value": 101.6,
-          "bank": 1.7,
-          "active_chip": null,
-          "captain": "Haaland",
-          "vice_captain": "Evanilson",
-          "automatic_subs": [
-            {
-              "entry": 5290231,
-              "element_in": 503,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
           "squad": [
             {
               "element_id": 1,
@@ -1621,16 +1921,16 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
-              "element_id": 469,
-              "player": "N.Williams",
+              "element_id": 362,
+              "player": "Jacquet",
               "position": 2,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 2
             },
             {
               "element_id": 115,
@@ -1639,16 +1939,16 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
-              "element_id": 503,
-              "player": "Van de Ven",
+              "element_id": 334,
+              "player": "Muharemovi\u0107",
               "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 1
             },
             {
               "element_id": 366,
@@ -1657,20 +1957,20 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 1
             },
             {
-              "element_id": 124,
-              "player": "Gro\u00df",
+              "element_id": 480,
+              "player": "Gibbs-White",
               "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 0
             },
             {
-              "element_id": 68,
-              "player": "Tavernier",
+              "element_id": 124,
+              "player": "Gro\u00df",
               "position": 7,
               "multiplier": 1,
               "is_captain": false,
@@ -1678,35 +1978,35 @@
               "live_points": 3
             },
             {
-              "element_id": 480,
-              "player": "Gibbs-White",
+              "element_id": 15,
+              "player": "\u00d8degaard",
               "position": 8,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
-              "element_id": 411,
-              "player": "Haaland",
+              "element_id": 166,
+              "player": "N.Jackson",
               "position": 9,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 13
-            },
-            {
-              "element_id": 167,
-              "player": "Delap",
-              "position": 10,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 9
             },
             {
-              "element_id": 79,
-              "player": "Evanilson",
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 10,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 12
+            },
+            {
+              "element_id": 106,
+              "player": "Thiago",
               "position": 11,
               "multiplier": 1,
               "is_captain": false,
@@ -1720,198 +2020,34 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
-              "element_id": 53,
-              "player": "Manzambi",
+              "element_id": 68,
+              "player": "Tavernier",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 11
+              "live_points": 2
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 304,
+              "player": "O'Shea",
               "position": 14,
               "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 0
-            },
-            {
-              "element_id": 31,
-              "player": "Konsa",
-              "position": 15,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 1
-            }
-          ]
-        },
-        {
-          "entry_id": 7188172,
-          "manager_name": "Jonny Billing",
-          "team_name": "McGinn & Tonic",
-          "league_position": 12,
-          "previous_league_position": 16,
-          "gameweek_points": 101,
-          "total_points": 957,
-          "overall_rank": 1572859,
-          "gameweek_rank": 431525,
-          "points_on_bench": 12,
-          "transfers": 0,
-          "transfer_cost": 0,
-          "team_value": 102.7,
-          "bank": 0.6,
-          "active_chip": null,
-          "captain": "Haaland",
-          "vice_captain": "Evanilson",
-          "automatic_subs": [
-            {
-              "entry": 7188172,
-              "element_in": 449,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
-          "squad": [
-            {
-              "element_id": 109,
-              "player": "Verbruggen",
-              "position": 1,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 115,
-              "player": "De Cuyper",
-              "position": 2,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 14
-            },
-            {
-              "element_id": 330,
-              "player": "Bogle",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 7
-            },
-            {
-              "element_id": 449,
-              "player": "Hall",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 7
-            },
-            {
-              "element_id": 366,
-              "player": "Wirtz",
-              "position": 5,
-              "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 6
             },
             {
-              "element_id": 124,
-              "player": "Gro\u00df",
-              "position": 6,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 453,
-              "player": "Barnes",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 18
-            },
-            {
-              "element_id": 400,
-              "player": "Doku",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 79,
-              "player": "Evanilson",
-              "position": 9,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 2
-            },
-            {
-              "element_id": 411,
-              "player": "Haaland",
-              "position": 10,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 13
-            },
-            {
-              "element_id": 166,
-              "player": "N.Jackson",
-              "position": 11,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 1,
-              "player": "Raya",
-              "position": 12,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 8,
-              "player": "Calafiori",
-              "position": 13,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 0
-            },
-            {
-              "element_id": 95,
-              "player": "O.Dango",
-              "position": 14,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 7
-            },
-            {
-              "element_id": 112,
-              "player": "Van Hecke",
+              "element_id": 173,
+              "player": "Thomas",
               "position": 15,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             }
           ]
         },
@@ -1919,13 +2055,13 @@
           "entry_id": 3514357,
           "manager_name": "Tom Patterson",
           "team_name": "full metal jacquet",
-          "league_position": 13,
-          "previous_league_position": 15,
-          "gameweek_points": 93,
-          "total_points": 953,
-          "overall_rank": 1692902,
-          "gameweek_rank": 1074606,
-          "points_on_bench": 4,
+          "league_position": 14,
+          "previous_league_position": 14,
+          "gameweek_points": 44,
+          "total_points": 997,
+          "overall_rank": 1917024,
+          "gameweek_rank": 5588490,
+          "points_on_bench": 10,
           "transfers": 0,
           "transfer_cost": 0,
           "team_value": 100.5,
@@ -1933,14 +2069,7 @@
           "active_chip": null,
           "captain": "Haaland",
           "vice_captain": "Calvert-Lewin",
-          "automatic_subs": [
-            {
-              "entry": 3514357,
-              "element_in": 423,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
+          "automatic_subs": [],
           "squad": [
             {
               "element_id": 385,
@@ -1949,38 +2078,38 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 2
             },
             {
-              "element_id": 229,
-              "player": "Tarkowski",
+              "element_id": 8,
+              "player": "Calafiori",
               "position": 2,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             },
             {
-              "element_id": 469,
-              "player": "N.Williams",
+              "element_id": 229,
+              "player": "Tarkowski",
               "position": 3,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
-              "element_id": 423,
-              "player": "Shaw",
+              "element_id": 469,
+              "player": "N.Williams",
               "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
-              "element_id": 124,
-              "player": "Gro\u00df",
+              "element_id": 53,
+              "player": "Manzambi",
               "position": 5,
               "multiplier": 1,
               "is_captain": false,
@@ -1988,22 +2117,22 @@
               "live_points": 8
             },
             {
-              "element_id": 53,
-              "player": "Manzambi",
+              "element_id": 453,
+              "player": "Barnes",
               "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 11
+              "live_points": 2
             },
             {
-              "element_id": 453,
-              "player": "Barnes",
+              "element_id": 124,
+              "player": "Gro\u00df",
               "position": 7,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 3
             },
             {
               "element_id": 366,
@@ -2012,34 +2141,34 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 411,
-              "player": "Haaland",
-              "position": 9,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 13
-            },
-            {
-              "element_id": 379,
-              "player": "Isak",
-              "position": 10,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 346,
               "player": "Calvert-Lewin",
-              "position": 11,
+              "position": 9,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 11
+              "live_points": 2
+            },
+            {
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 10,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 12
+            },
+            {
+              "element_id": 379,
+              "player": "Isak",
+              "position": 11,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
             },
             {
               "element_id": 497,
@@ -2051,8 +2180,8 @@
               "live_points": 0
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 423,
+              "player": "Shaw",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
@@ -2075,171 +2204,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
-            }
-          ]
-        },
-        {
-          "entry_id": 7054850,
-          "manager_name": "Tim Key",
-          "team_name": "Flying Canary",
-          "league_position": 14,
-          "previous_league_position": 13,
-          "gameweek_points": 86,
-          "total_points": 949,
-          "overall_rank": 1808938,
-          "gameweek_rank": 2167614,
-          "points_on_bench": 8,
-          "transfers": 2,
-          "transfer_cost": 0,
-          "team_value": 102.2,
-          "bank": 1.2,
-          "active_chip": "3xc",
-          "captain": "Haaland",
-          "vice_captain": "N.Jackson",
-          "automatic_subs": [
-            {
-              "entry": 7054850,
-              "element_in": 304,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
-          "squad": [
-            {
-              "element_id": 1,
-              "player": "Raya",
-              "position": 1,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 115,
-              "player": "De Cuyper",
-              "position": 2,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 14
-            },
-            {
-              "element_id": 304,
-              "player": "O'Shea",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 334,
-              "player": "Muharemovi\u0107",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 366,
-              "player": "Wirtz",
-              "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 480,
-              "player": "Gibbs-White",
-              "position": 6,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 124,
-              "player": "Gro\u00df",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 411,
-              "player": "Haaland",
-              "position": 9,
-              "multiplier": 3,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 13
-            },
-            {
-              "element_id": 79,
-              "player": "Evanilson",
-              "position": 10,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 166,
-              "player": "N.Jackson",
-              "position": 11,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 2
-            },
-            {
-              "element_id": 496,
-              "player": "Kinsky",
-              "position": 12,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 15,
-              "player": "\u00d8degaard",
-              "position": 13,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 8,
-              "player": "Calafiori",
-              "position": 14,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 0
-            },
-            {
-              "element_id": 173,
-              "player": "Thomas",
-              "position": 15,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 4
+              "live_points": 9
             }
           ]
         },
@@ -2248,15 +2213,15 @@
           "manager_name": "Peter Dakin",
           "team_name": "What Have I Done..",
           "league_position": 15,
-          "previous_league_position": 14,
-          "gameweek_points": 71,
-          "total_points": 934,
-          "overall_rank": 2291793,
-          "gameweek_rank": 5219820,
-          "points_on_bench": 21,
-          "transfers": 1,
+          "previous_league_position": 15,
+          "gameweek_points": 60,
+          "total_points": 994,
+          "overall_rank": 2007136,
+          "gameweek_rank": 1245966,
+          "points_on_bench": 14,
+          "transfers": 0,
           "transfer_cost": 0,
-          "team_value": 104.9,
+          "team_value": 105.0,
           "bank": 0.4,
           "active_chip": null,
           "captain": "Haaland",
@@ -2270,7 +2235,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 115,
@@ -2279,7 +2244,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
               "element_id": 362,
@@ -2288,7 +2253,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             },
             {
               "element_id": 4,
@@ -2297,47 +2262,47 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             },
             {
-              "element_id": 15,
-              "player": "\u00d8degaard",
+              "element_id": 112,
+              "player": "Van Hecke",
               "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 9
+            },
+            {
+              "element_id": 15,
+              "player": "\u00d8degaard",
+              "position": 6,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
             },
             {
               "element_id": 124,
               "player": "Gro\u00df",
-              "position": 6,
+              "position": 7,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 8
+              "live_points": 3
             },
             {
               "element_id": 366,
               "player": "Wirtz",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
               "position": 8,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 1
             },
             {
-              "element_id": 166,
-              "player": "N.Jackson",
+              "element_id": 68,
+              "player": "Tavernier",
               "position": 9,
               "multiplier": 1,
               "is_captain": false,
@@ -2345,13 +2310,13 @@
               "live_points": 2
             },
             {
-              "element_id": 79,
-              "player": "Evanilson",
+              "element_id": 166,
+              "player": "N.Jackson",
               "position": 10,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 9
             },
             {
               "element_id": 411,
@@ -2360,7 +2325,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 572,
@@ -2369,7 +2334,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 4
             },
             {
               "element_id": 53,
@@ -2378,16 +2343,16 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 11
+              "live_points": 8
             },
             {
-              "element_id": 112,
-              "player": "Van Hecke",
+              "element_id": 79,
+              "player": "Evanilson",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 1
             },
             {
               "element_id": 449,
@@ -2396,7 +2361,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 7
+              "live_points": 1
             }
           ]
         },
@@ -2405,19 +2370,19 @@
           "manager_name": "Alex Giddings",
           "team_name": "Serious Konsaquences",
           "league_position": 16,
-          "previous_league_position": 12,
-          "gameweek_points": 52,
-          "total_points": 930,
-          "overall_rank": 2431080,
-          "gameweek_rank": 9010058,
-          "points_on_bench": 12,
+          "previous_league_position": 16,
+          "gameweek_points": 48,
+          "total_points": 978,
+          "overall_rank": 2561084,
+          "gameweek_rank": 4889206,
+          "points_on_bench": 27,
           "transfers": 1,
           "transfer_cost": 0,
-          "team_value": 101.9,
-          "bank": 0.6,
+          "team_value": 102.0,
+          "bank": 0.1,
           "active_chip": null,
-          "captain": "Evanilson",
-          "vice_captain": "Haaland",
+          "captain": "Haaland",
+          "vice_captain": "Havertz",
           "automatic_subs": [],
           "squad": [
             {
@@ -2427,7 +2392,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 87,
@@ -2436,7 +2401,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 7
             },
             {
               "element_id": 115,
@@ -2445,7 +2410,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
               "element_id": 330,
@@ -2454,70 +2419,70 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 7
-            },
-            {
-              "element_id": 368,
-              "player": "Szoboszlai",
-              "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 3
             },
             {
               "element_id": 40,
               "player": "Rogers",
-              "position": 6,
+              "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 480,
               "player": "Gibbs-White",
-              "position": 7,
+              "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 15,
               "player": "\u00d8degaard",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 124,
+              "player": "Gro\u00df",
               "position": 8,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 3
             },
             {
               "element_id": 79,
               "player": "Evanilson",
               "position": 9,
-              "multiplier": 2,
-              "is_captain": true,
+              "multiplier": 1,
+              "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
-              "element_id": 411,
-              "player": "Haaland",
+              "element_id": 26,
+              "player": "Havertz",
               "position": 10,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 13
+              "live_points": 0
             },
             {
-              "element_id": 166,
-              "player": "N.Jackson",
+              "element_id": 411,
+              "player": "Haaland",
               "position": 11,
-              "multiplier": 1,
-              "is_captain": false,
+              "multiplier": 2,
+              "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 12
             },
             {
               "element_id": 572,
@@ -2526,16 +2491,16 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 4
             },
             {
-              "element_id": 124,
-              "player": "Gro\u00df",
+              "element_id": 368,
+              "player": "Szoboszlai",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 10
             },
             {
               "element_id": 112,
@@ -2544,7 +2509,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 9
             },
             {
               "element_id": 279,
@@ -2553,7 +2518,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 4
             }
           ]
         },
@@ -2563,116 +2528,109 @@
           "team_name": "Norti FC",
           "league_position": 17,
           "previous_league_position": 17,
-          "gameweek_points": 76,
-          "total_points": 925,
-          "overall_rank": 2597474,
-          "gameweek_rank": 3955378,
-          "points_on_bench": 14,
-          "transfers": 0,
+          "gameweek_points": 44,
+          "total_points": 969,
+          "overall_rank": 2827480,
+          "gameweek_rank": 5832923,
+          "points_on_bench": 5,
+          "transfers": 2,
           "transfer_cost": 0,
-          "team_value": 101.2,
-          "bank": 0.5,
+          "team_value": 100.9,
+          "bank": 2.8,
           "active_chip": null,
-          "captain": "Haaland",
-          "vice_captain": "Rogers",
-          "automatic_subs": [
-            {
-              "entry": 5257077,
-              "element_in": 391,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
+          "captain": "Rogers",
+          "vice_captain": "Haaland",
+          "automatic_subs": [],
           "squad": [
             {
-              "element_id": 496,
-              "player": "Kinsky",
+              "element_id": 109,
+              "player": "Verbruggen",
               "position": 1,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 7
             },
             {
-              "element_id": 31,
-              "player": "Konsa",
+              "element_id": 8,
+              "player": "Calafiori",
               "position": 2,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
-            },
-            {
-              "element_id": 391,
-              "player": "Gvardiol",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 5
+              "live_points": 0
             },
             {
               "element_id": 115,
               "player": "De Cuyper",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 31,
+              "player": "Konsa",
               "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 0
             },
             {
-              "element_id": 557,
-              "player": "Tzolis",
+              "element_id": 124,
+              "player": "Gro\u00df",
               "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 154,
-              "player": "Palmer",
-              "position": 6,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 1
-            },
-            {
-              "element_id": 367,
-              "player": "Gakpo",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 15
+              "live_points": 3
             },
             {
               "element_id": 40,
               "player": "Rogers",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 2
-            },
-            {
-              "element_id": 411,
-              "player": "Haaland",
-              "position": 9,
+              "position": 6,
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 0
+            },
+            {
+              "element_id": 557,
+              "player": "Tzolis",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 453,
+              "player": "Barnes",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
             },
             {
               "element_id": 166,
               "player": "N.Jackson",
-              "position": 10,
+              "position": 9,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 9
+            },
+            {
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 10,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 12
             },
             {
               "element_id": 79,
@@ -2681,7 +2639,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 110,
@@ -2690,25 +2648,25 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 4
+              "live_points": 0
             },
             {
-              "element_id": 124,
-              "player": "Gro\u00df",
+              "element_id": 367,
+              "player": "Gakpo",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 0
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 391,
+              "player": "Gvardiol",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 5
             },
             {
               "element_id": 175,
@@ -2717,7 +2675,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             }
           ]
         },
@@ -2726,15 +2684,15 @@
           "manager_name": "Luke Johnson",
           "team_name": "MeMyselfNdiaye",
           "league_position": 18,
-          "previous_league_position": 19,
-          "gameweek_points": 86,
-          "total_points": 900,
-          "overall_rank": 3523895,
-          "gameweek_rank": 2042862,
-          "points_on_bench": 12,
+          "previous_league_position": 18,
+          "gameweek_points": 52,
+          "total_points": 952,
+          "overall_rank": 3424636,
+          "gameweek_rank": 3161429,
+          "points_on_bench": 4,
           "transfers": 0,
           "transfer_cost": 0,
-          "team_value": 101.5,
+          "team_value": 101.6,
           "bank": 0.5,
           "active_chip": null,
           "captain": "Barnes",
@@ -2748,7 +2706,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 115,
@@ -2757,7 +2715,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
               "element_id": 362,
@@ -2766,16 +2724,16 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             },
             {
-              "element_id": 449,
-              "player": "Hall",
+              "element_id": 61,
+              "player": "Truffert",
               "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 7
+              "live_points": 1
             },
             {
               "element_id": 480,
@@ -2784,7 +2742,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 368,
@@ -2793,7 +2751,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 2
+              "live_points": 10
             },
             {
               "element_id": 68,
@@ -2802,7 +2760,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             },
             {
               "element_id": 453,
@@ -2811,7 +2769,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 2
             },
             {
               "element_id": 411,
@@ -2820,7 +2778,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 379,
@@ -2838,7 +2796,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 9
             },
             {
               "element_id": 250,
@@ -2847,16 +2805,16 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 7
+              "live_points": 1
             },
             {
-              "element_id": 61,
-              "player": "Truffert",
+              "element_id": 449,
+              "player": "Hall",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 586,
@@ -2865,7 +2823,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 1
             },
             {
               "element_id": 51,
@@ -2874,7 +2832,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 1
             }
           ]
         },
@@ -2883,12 +2841,12 @@
           "manager_name": "Adam Mardle",
           "team_name": "4_MANAGERS_A_SEASON",
           "league_position": 19,
-          "previous_league_position": 20,
-          "gameweek_points": 85,
-          "total_points": 895,
-          "overall_rank": 3707283,
-          "gameweek_rank": 2209373,
-          "points_on_bench": 2,
+          "previous_league_position": 19,
+          "gameweek_points": 54,
+          "total_points": 949,
+          "overall_rank": 3527624,
+          "gameweek_rank": 2596617,
+          "points_on_bench": 9,
           "transfers": 0,
           "transfer_cost": 0,
           "team_value": 100.0,
@@ -2896,14 +2854,7 @@
           "active_chip": null,
           "captain": "Haaland",
           "vice_captain": "Evanilson",
-          "automatic_subs": [
-            {
-              "entry": 7366246,
-              "element_in": 88,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
+          "automatic_subs": [],
           "squad": [
             {
               "element_id": 109,
@@ -2912,11 +2863,11 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 7
             },
             {
-              "element_id": 88,
-              "player": "Kayode",
+              "element_id": 8,
+              "player": "Calafiori",
               "position": 2,
               "multiplier": 1,
               "is_captain": false,
@@ -2924,22 +2875,22 @@
               "live_points": 0
             },
             {
-              "element_id": 391,
-              "player": "Gvardiol",
+              "element_id": 115,
+              "player": "De Cuyper",
               "position": 3,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 5
+              "live_points": 10
             },
             {
-              "element_id": 115,
-              "player": "De Cuyper",
+              "element_id": 391,
+              "player": "Gvardiol",
               "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 5
             },
             {
               "element_id": 480,
@@ -2948,7 +2899,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 68,
@@ -2957,25 +2908,25 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 124,
-              "player": "Gro\u00df",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 2
             },
             {
               "element_id": 426,
               "player": "B.Fernandes",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 124,
+              "player": "Gro\u00df",
               "position": 8,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 15
+              "live_points": 3
             },
             {
               "element_id": 411,
@@ -2984,7 +2935,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 79,
@@ -2993,7 +2944,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 249,
@@ -3020,16 +2971,16 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 3
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 88,
+              "player": "Kayode",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 6
             },
             {
               "element_id": 175,
@@ -3038,7 +2989,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             }
           ]
         },
@@ -3047,33 +2998,20 @@
           "manager_name": "Erica Canela",
           "team_name": "Hotel Calafiori",
           "league_position": 20,
-          "previous_league_position": 21,
-          "gameweek_points": 83,
-          "total_points": 883,
-          "overall_rank": 4155031,
-          "gameweek_rank": 2553809,
-          "points_on_bench": 7,
+          "previous_league_position": 20,
+          "gameweek_points": 44,
+          "total_points": 927,
+          "overall_rank": 4297694,
+          "gameweek_rank": 5588490,
+          "points_on_bench": 8,
           "transfers": 0,
           "transfer_cost": 0,
-          "team_value": 100.6,
+          "team_value": 100.7,
           "bank": 0.2,
           "active_chip": null,
           "captain": "Haaland",
           "vice_captain": "Raya",
-          "automatic_subs": [
-            {
-              "entry": 7926010,
-              "element_in": 165,
-              "element_out": 8,
-              "event": 16
-            },
-            {
-              "entry": 7926010,
-              "element_in": 209,
-              "element_out": 508,
-              "event": 16
-            }
-          ],
+          "automatic_subs": [],
           "squad": [
             {
               "element_id": 1,
@@ -3082,29 +3020,29 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 2
+              "live_points": 0
             },
             {
-              "element_id": 362,
-              "player": "Jacquet",
+              "element_id": 8,
+              "player": "Calafiori",
               "position": 2,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             },
             {
-              "element_id": 330,
-              "player": "Bogle",
+              "element_id": 362,
+              "player": "Jacquet",
               "position": 3,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 7
+              "live_points": 2
             },
             {
-              "element_id": 649,
-              "player": "Maitland-Niles",
+              "element_id": 508,
+              "player": "Davies",
               "position": 4,
               "multiplier": 1,
               "is_captain": false,
@@ -3112,44 +3050,44 @@
               "live_points": 0
             },
             {
-              "element_id": 209,
-              "player": "Johnson",
+              "element_id": 649,
+              "player": "Maitland-Niles",
               "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
-              "element_id": 426,
-              "player": "B.Fernandes",
+              "element_id": 330,
+              "player": "Bogle",
               "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 15
+              "live_points": 3
             },
             {
-              "element_id": 124,
-              "player": "Gro\u00df",
+              "element_id": 426,
+              "player": "B.Fernandes",
               "position": 7,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 453,
-              "player": "Barnes",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 0
             },
             {
               "element_id": 368,
               "player": "Szoboszlai",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 453,
+              "player": "Barnes",
               "position": 9,
               "multiplier": 1,
               "is_captain": false,
@@ -3157,13 +3095,13 @@
               "live_points": 2
             },
             {
-              "element_id": 165,
-              "player": "Jo\u00e3o Pedro",
+              "element_id": 124,
+              "player": "Gro\u00df",
               "position": 10,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 3
             },
             {
               "element_id": 411,
@@ -3172,7 +3110,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 597,
@@ -3181,11 +3119,11 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 7
+              "live_points": 8
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 165,
+              "player": "Jo\u00e3o Pedro",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
@@ -3193,8 +3131,8 @@
               "live_points": 0
             },
             {
-              "element_id": 508,
-              "player": "Davies",
+              "element_id": 209,
+              "player": "Johnson",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
@@ -3217,33 +3155,20 @@
           "manager_name": "Edward Rhodes",
           "team_name": "McGinn & Tonic",
           "league_position": 21,
-          "previous_league_position": 18,
-          "gameweek_points": 34,
-          "total_points": 852,
-          "overall_rank": 5311582,
-          "gameweek_rank": 10804417,
-          "points_on_bench": 2,
+          "previous_league_position": 21,
+          "gameweek_points": 21,
+          "total_points": 873,
+          "overall_rank": 6066182,
+          "gameweek_rank": 10005720,
+          "points_on_bench": 9,
           "transfers": 0,
           "transfer_cost": 0,
-          "team_value": 100.2,
+          "team_value": 100.1,
           "bank": 2.9,
           "active_chip": null,
           "captain": "Gibbs-White",
           "vice_captain": "A.Becker",
-          "automatic_subs": [
-            {
-              "entry": 6673423,
-              "element_in": 334,
-              "element_out": 8,
-              "event": 16
-            },
-            {
-              "entry": 6673423,
-              "element_in": 464,
-              "element_out": 12,
-              "event": 16
-            }
-          ],
+          "automatic_subs": [],
           "squad": [
             {
               "element_id": 350,
@@ -3252,39 +3177,57 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 3
+              "live_points": 2
             },
             {
-              "element_id": 4,
-              "player": "Gabriel",
+              "element_id": 8,
+              "player": "Calafiori",
               "position": 2,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 334,
-              "player": "Muharemovi\u0107",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 0
             },
             {
               "element_id": 469,
               "player": "N.Williams",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 4,
+              "player": "Gabriel",
               "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
-              "element_id": 40,
-              "player": "Rogers",
+              "element_id": 53,
+              "player": "Manzambi",
               "position": 5,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 8
+            },
+            {
+              "element_id": 12,
+              "player": "Saka",
+              "position": 6,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 397,
+              "player": "Semenyo",
+              "position": 7,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
@@ -3293,33 +3236,15 @@
             {
               "element_id": 480,
               "player": "Gibbs-White",
-              "position": 6,
+              "position": 8,
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
-              "element_id": 53,
-              "player": "Manzambi",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 11
-            },
-            {
-              "element_id": 397,
-              "player": "Semenyo",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 1
-            },
-            {
-              "element_id": 464,
-              "player": "Wissa",
+              "element_id": 40,
+              "player": "Rogers",
               "position": 9,
               "multiplier": 1,
               "is_captain": false,
@@ -3333,7 +3258,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 9
             },
             {
               "element_id": 165,
@@ -3342,7 +3267,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
               "element_id": 301,
@@ -3354,17 +3279,17 @@
               "live_points": 0
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 334,
+              "player": "Muharemovi\u0107",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 1
             },
             {
-              "element_id": 12,
-              "player": "Saka",
+              "element_id": 464,
+              "player": "Wissa",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
@@ -3378,7 +3303,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 8
             }
           ]
         }
@@ -3395,18 +3320,18 @@
           "team_name": "Sound of the Tzolis",
           "league_position": 1,
           "previous_league_position": 1,
-          "gameweek_points": 89,
-          "total_points": 1062,
-          "overall_rank": 61812,
-          "gameweek_rank": 1653220,
-          "points_on_bench": 23,
-          "transfers": 1,
+          "gameweek_points": 44,
+          "total_points": 1106,
+          "overall_rank": 99035,
+          "gameweek_rank": 5832923,
+          "points_on_bench": 12,
+          "transfers": 2,
           "transfer_cost": 0,
-          "team_value": 105.0,
-          "bank": 3.2,
+          "team_value": 104.8,
+          "bank": 1.2,
           "active_chip": null,
-          "captain": "Haaland",
-          "vice_captain": "De Cuyper",
+          "captain": "Thiago",
+          "vice_captain": "Haaland",
           "automatic_subs": [],
           "squad": [
             {
@@ -3416,7 +3341,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 2
             },
             {
               "element_id": 566,
@@ -3425,77 +3350,77 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 10
-            },
-            {
-              "element_id": 334,
-              "player": "Muharemovi\u0107",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 2
             },
             {
               "element_id": 504,
               "player": "Vuskovic",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 115,
-              "player": "De Cuyper",
-              "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 14
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 6,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 40,
-              "player": "Rogers",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 366,
-              "player": "Wirtz",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 124,
-              "player": "Gro\u00df",
-              "position": 9,
+              "position": 3,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 8
             },
             {
-              "element_id": 79,
-              "player": "Evanilson",
-              "position": 10,
+              "element_id": 115,
+              "player": "De Cuyper",
+              "position": 4,
               "multiplier": 1,
               "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 453,
+              "player": "Barnes",
+              "position": 5,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 40,
+              "player": "Rogers",
+              "position": 6,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 366,
+              "player": "Wirtz",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 124,
+              "player": "Gro\u00df",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 3
+            },
+            {
+              "element_id": 165,
+              "player": "Jo\u00e3o Pedro",
+              "position": 9,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 106,
+              "player": "Thiago",
+              "position": 10,
+              "multiplier": 2,
+              "is_captain": true,
               "is_vice_captain": false,
               "live_points": 2
             },
@@ -3503,10 +3428,10 @@
               "element_id": 411,
               "player": "Haaland",
               "position": 11,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 13
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 12
             },
             {
               "element_id": 496,
@@ -3515,11 +3440,11 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
-              "element_id": 166,
-              "player": "N.Jackson",
+              "element_id": 68,
+              "player": "Tavernier",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
@@ -3527,13 +3452,13 @@
               "live_points": 2
             },
             {
-              "element_id": 453,
-              "player": "Barnes",
+              "element_id": 334,
+              "player": "Muharemovi\u0107",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 1
             },
             {
               "element_id": 31,
@@ -3542,171 +3467,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
-            }
-          ]
-        },
-        {
-          "entry_id": 361353,
-          "manager_name": "Kellen Playford",
-          "team_name": "Jogo Bonito",
-          "league_position": 2,
-          "previous_league_position": 2,
-          "gameweek_points": 99,
-          "total_points": 978,
-          "overall_rank": 1034047,
-          "gameweek_rank": 577202,
-          "points_on_bench": 6,
-          "transfers": 1,
-          "transfer_cost": 0,
-          "team_value": 103.4,
-          "bank": 5.0,
-          "active_chip": null,
-          "captain": "Gro\u00df",
-          "vice_captain": "Haaland",
-          "automatic_subs": [
-            {
-              "entry": 361353,
-              "element_in": 453,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
-          "squad": [
-            {
-              "element_id": 57,
-              "player": "Petrovi\u0107",
-              "position": 1,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 504,
-              "player": "Vuskovic",
-              "position": 2,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 115,
-              "player": "De Cuyper",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 14
-            },
-            {
-              "element_id": 4,
-              "player": "Gabriel",
-              "position": 4,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 453,
-              "player": "Barnes",
-              "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 18
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 6,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 52,
-              "player": "Alysson",
-              "position": 7,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 15
-            },
-            {
-              "element_id": 95,
-              "player": "O.Dango",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 7
-            },
-            {
-              "element_id": 124,
-              "player": "Gro\u00df",
-              "position": 9,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 8
-            },
-            {
-              "element_id": 79,
-              "player": "Evanilson",
-              "position": 10,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 411,
-              "player": "Haaland",
-              "position": 11,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 13
-            },
-            {
-              "element_id": 496,
-              "player": "Kinsky",
-              "position": 12,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
-            },
-            {
-              "element_id": 8,
-              "player": "Calafiori",
-              "position": 13,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
               "live_points": 0
-            },
-            {
-              "element_id": 112,
-              "player": "Van Hecke",
-              "position": 14,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 224,
-              "player": "Nketiah",
-              "position": 15,
-              "multiplier": 0,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 1
             }
           ]
         },
@@ -3714,20 +3475,20 @@
           "entry_id": 594826,
           "manager_name": "Alex Levy",
           "team_name": "FiorenTina Turner",
-          "league_position": 3,
+          "league_position": 2,
           "previous_league_position": 3,
-          "gameweek_points": 94,
-          "total_points": 959,
-          "overall_rank": 1532813,
-          "gameweek_rank": 1046347,
-          "points_on_bench": 19,
-          "transfers": 2,
+          "gameweek_points": 62,
+          "total_points": 1021,
+          "overall_rank": 1269353,
+          "gameweek_rank": 1002436,
+          "points_on_bench": 9,
+          "transfers": 1,
           "transfer_cost": 0,
-          "team_value": 102.7,
-          "bank": 0.0,
+          "team_value": 103.1,
+          "bank": 1.6,
           "active_chip": null,
           "captain": "Haaland",
-          "vice_captain": "Gro\u00df",
+          "vice_captain": "O.Dango",
           "automatic_subs": [],
           "squad": [
             {
@@ -3737,7 +3498,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 7
             },
             {
               "element_id": 115,
@@ -3746,7 +3507,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
               "element_id": 4,
@@ -3755,7 +3516,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             },
             {
               "element_id": 60,
@@ -3764,7 +3525,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 5
+              "live_points": 4
             },
             {
               "element_id": 453,
@@ -3773,7 +3534,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 18
+              "live_points": 2
             },
             {
               "element_id": 366,
@@ -3782,7 +3543,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 1
             },
             {
               "element_id": 124,
@@ -3790,17 +3551,17 @@
               "position": 7,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 8
+              "is_vice_captain": false,
+              "live_points": 3
             },
             {
-              "element_id": 480,
-              "player": "Gibbs-White",
+              "element_id": 95,
+              "player": "O.Dango",
               "position": 8,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
+              "is_vice_captain": true,
+              "live_points": 1
             },
             {
               "element_id": 166,
@@ -3809,7 +3570,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 9
             },
             {
               "element_id": 411,
@@ -3818,7 +3579,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 79,
@@ -3827,7 +3588,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 497,
@@ -3845,7 +3606,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 1
             },
             {
               "element_id": 53,
@@ -3854,7 +3615,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 11
+              "live_points": 8
             },
             {
               "element_id": 175,
@@ -3863,7 +3624,164 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
+              "live_points": 0
+            }
+          ]
+        },
+        {
+          "entry_id": 361353,
+          "manager_name": "Kellen Playford",
+          "team_name": "Jogo Bonito",
+          "league_position": 2,
+          "previous_league_position": 2,
+          "gameweek_points": 43,
+          "total_points": 1021,
+          "overall_rank": 1257442,
+          "gameweek_rank": 6129808,
+          "points_on_bench": 12,
+          "transfers": 2,
+          "transfer_cost": 0,
+          "team_value": 103.4,
+          "bank": 0.6,
+          "active_chip": null,
+          "captain": "B.Fernandes",
+          "vice_captain": "Haaland",
+          "automatic_subs": [],
+          "squad": [
+            {
+              "element_id": 57,
+              "player": "Petrovi\u0107",
+              "position": 1,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 3
+            },
+            {
+              "element_id": 115,
+              "player": "De Cuyper",
+              "position": 2,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 504,
+              "player": "Vuskovic",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 8
+            },
+            {
+              "element_id": 4,
+              "player": "Gabriel",
+              "position": 4,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 8,
+              "player": "Calafiori",
+              "position": 5,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 88,
+              "player": "Kayode",
+              "position": 6,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 6
+            },
+            {
+              "element_id": 124,
+              "player": "Gro\u00df",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 3
+            },
+            {
+              "element_id": 95,
+              "player": "O.Dango",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 52,
+              "player": "Alysson",
+              "position": 9,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 426,
+              "player": "B.Fernandes",
+              "position": 10,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 411,
+              "player": "Haaland",
+              "position": 11,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": true,
+              "live_points": 12
+            },
+            {
+              "element_id": 496,
+              "player": "Kinsky",
+              "position": 12,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 10
+            },
+            {
+              "element_id": 453,
+              "player": "Barnes",
+              "position": 13,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
               "live_points": 2
+            },
+            {
+              "element_id": 79,
+              "player": "Evanilson",
+              "position": 14,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 224,
+              "player": "Nketiah",
+              "position": 15,
+              "multiplier": 0,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
             }
           ]
         },
@@ -3873,12 +3791,12 @@
           "team_name": "Not Too Xabi",
           "league_position": 4,
           "previous_league_position": 4,
-          "gameweek_points": 70,
-          "total_points": 896,
-          "overall_rank": 3693758,
-          "gameweek_rank": 5511385,
+          "gameweek_points": 57,
+          "total_points": 953,
+          "overall_rank": 3410091,
+          "gameweek_rank": 1865670,
           "points_on_bench": 8,
-          "transfers": 4,
+          "transfers": 0,
           "transfer_cost": 0,
           "team_value": 101.6,
           "bank": 1.9,
@@ -3894,7 +3812,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 115,
@@ -3903,7 +3821,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
               "element_id": 504,
@@ -3912,7 +3830,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
+              "live_points": 8
             },
             {
               "element_id": 4,
@@ -3921,7 +3839,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             },
             {
               "element_id": 15,
@@ -3930,7 +3848,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 124,
@@ -3939,7 +3857,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 3
             },
             {
               "element_id": 68,
@@ -3948,7 +3866,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             },
             {
               "element_id": 40,
@@ -3957,7 +3875,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 166,
@@ -3966,7 +3884,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 2
+              "live_points": 9
             },
             {
               "element_id": 411,
@@ -3975,7 +3893,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 79,
@@ -3984,7 +3902,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 110,
@@ -3993,7 +3911,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 4
+              "live_points": 0
             },
             {
               "element_id": 259,
@@ -4002,7 +3920,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 8
             },
             {
               "element_id": 212,
@@ -4020,7 +3938,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             }
           ]
         },
@@ -4030,35 +3948,28 @@
           "team_name": "Calafiorinia Dreamin",
           "league_position": 5,
           "previous_league_position": 5,
-          "gameweek_points": 85,
-          "total_points": 895,
-          "overall_rank": 3707283,
-          "gameweek_rank": 2209373,
-          "points_on_bench": 5,
-          "transfers": 0,
+          "gameweek_points": 32,
+          "total_points": 927,
+          "overall_rank": 4311763,
+          "gameweek_rank": 8736386,
+          "points_on_bench": 23,
+          "transfers": 3,
           "transfer_cost": 0,
-          "team_value": 102.2,
-          "bank": 7.5,
+          "team_value": 101.7,
+          "bank": 9.0,
           "active_chip": null,
-          "captain": "Barnes",
-          "vice_captain": "Van Hecke",
-          "automatic_subs": [
-            {
-              "entry": 6077675,
-              "element_in": 400,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
+          "captain": "O.Dango",
+          "vice_captain": "Raya",
+          "automatic_subs": [],
           "squad": [
             {
-              "element_id": 109,
-              "player": "Verbruggen",
+              "element_id": 1,
+              "player": "Raya",
               "position": 1,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 8
+              "is_vice_captain": true,
+              "live_points": 0
             },
             {
               "element_id": 115,
@@ -4067,74 +3978,74 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
+            },
+            {
+              "element_id": 8,
+              "player": "Calafiori",
+              "position": 3,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
             },
             {
               "element_id": 112,
               "player": "Van Hecke",
-              "position": 3,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 3
-            },
-            {
-              "element_id": 332,
-              "player": "Justin",
               "position": 4,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 400,
-              "player": "Doku",
-              "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
-            },
-            {
-              "element_id": 68,
-              "player": "Tavernier",
-              "position": 6,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 9
             },
             {
               "element_id": 453,
               "player": "Barnes",
-              "position": 7,
-              "multiplier": 2,
-              "is_captain": true,
-              "is_vice_captain": false,
-              "live_points": 18
-            },
-            {
-              "element_id": 366,
-              "player": "Wirtz",
-              "position": 8,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
-            },
-            {
-              "element_id": 379,
-              "player": "Isak",
-              "position": 9,
+              "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
               "live_points": 2
             },
             {
-              "element_id": 79,
-              "player": "Evanilson",
+              "element_id": 366,
+              "player": "Wirtz",
+              "position": 6,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 68,
+              "player": "Tavernier",
+              "position": 7,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 127,
+              "player": "Gomez",
+              "position": 8,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 2
+            },
+            {
+              "element_id": 95,
+              "player": "O.Dango",
+              "position": 9,
+              "multiplier": 2,
+              "is_captain": true,
+              "is_vice_captain": false,
+              "live_points": 1
+            },
+            {
+              "element_id": 379,
+              "player": "Isak",
               "position": 10,
               "multiplier": 1,
               "is_captain": false,
@@ -4142,8 +4053,8 @@
               "live_points": 2
             },
             {
-              "element_id": 166,
-              "player": "N.Jackson",
+              "element_id": 346,
+              "player": "Calvert-Lewin",
               "position": 11,
               "multiplier": 1,
               "is_captain": false,
@@ -4151,22 +4062,22 @@
               "live_points": 2
             },
             {
-              "element_id": 1,
-              "player": "Raya",
+              "element_id": 109,
+              "player": "Verbruggen",
               "position": 12,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 7
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 166,
+              "player": "N.Jackson",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 9
             },
             {
               "element_id": 87,
@@ -4175,11 +4086,11 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 7
             },
             {
-              "element_id": 41,
-              "player": "Buend\u00eda",
+              "element_id": 332,
+              "player": "Justin",
               "position": 15,
               "multiplier": 0,
               "is_captain": false,
@@ -4193,27 +4104,20 @@
           "manager_name": "Elijah Richmond",
           "team_name": "Hat-rick Haaland",
           "league_position": 6,
-          "previous_league_position": 7,
-          "gameweek_points": 70,
-          "total_points": 807,
-          "overall_rank": 6810194,
-          "gameweek_rank": 5293489,
-          "points_on_bench": 1,
+          "previous_league_position": 6,
+          "gameweek_points": 42,
+          "total_points": 849,
+          "overall_rank": 6748011,
+          "gameweek_rank": 6180599,
+          "points_on_bench": 0,
           "transfers": 0,
           "transfer_cost": 0,
-          "team_value": 98.9,
+          "team_value": 99.2,
           "bank": 2.0,
           "active_chip": null,
           "captain": "Haaland",
           "vice_captain": "Rice",
-          "automatic_subs": [
-            {
-              "entry": 3413917,
-              "element_in": 202,
-              "element_out": 142,
-              "event": 16
-            }
-          ],
+          "automatic_subs": [],
           "squad": [
             {
               "element_id": 384,
@@ -4231,7 +4135,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 4
+              "live_points": 0
             },
             {
               "element_id": 61,
@@ -4240,7 +4144,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 115,
@@ -4249,16 +4153,16 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
-              "element_id": 202,
-              "player": "Richards",
+              "element_id": 142,
+              "player": "James",
               "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             },
             {
               "element_id": 397,
@@ -4267,7 +4171,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 2
             },
             {
               "element_id": 13,
@@ -4276,7 +4180,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 4
+              "live_points": 0
             },
             {
               "element_id": 156,
@@ -4285,7 +4189,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 261,
@@ -4294,7 +4198,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 2
             },
             {
               "element_id": 411,
@@ -4303,7 +4207,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 26,
@@ -4312,7 +4216,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 8
+              "live_points": 0
             },
             {
               "element_id": 497,
@@ -4324,8 +4228,8 @@
               "live_points": 0
             },
             {
-              "element_id": 142,
-              "player": "James",
+              "element_id": 202,
+              "player": "Richards",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
@@ -4339,7 +4243,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
               "element_id": 552,
@@ -4357,27 +4261,20 @@
           "manager_name": "Victoria Austin",
           "team_name": "RicO'Shea",
           "league_position": 7,
-          "previous_league_position": 6,
-          "gameweek_points": 45,
-          "total_points": 792,
-          "overall_rank": 7245394,
-          "gameweek_rank": 9852910,
-          "points_on_bench": 0,
+          "previous_league_position": 7,
+          "gameweek_points": 36,
+          "total_points": 828,
+          "overall_rank": 7290566,
+          "gameweek_rank": 7732735,
+          "points_on_bench": 14,
           "transfers": 0,
           "transfer_cost": 0,
-          "team_value": 99.8,
+          "team_value": 99.7,
           "bank": 1.3,
           "active_chip": null,
           "captain": "Palmer",
           "vice_captain": "Jo\u00e3o Pedro",
-          "automatic_subs": [
-            {
-              "entry": 2969751,
-              "element_in": 87,
-              "element_out": 8,
-              "event": 16
-            }
-          ],
+          "automatic_subs": [],
           "squad": [
             {
               "element_id": 384,
@@ -4395,16 +4292,16 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
-              "element_id": 87,
-              "player": "Ajer",
+              "element_id": 8,
+              "player": "Calafiori",
               "position": 3,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 31,
@@ -4413,25 +4310,25 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
-            },
-            {
-              "element_id": 565,
-              "player": "M.Sangar\u00e9",
-              "position": 5,
-              "multiplier": 1,
-              "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
               "element_id": 15,
               "player": "\u00d8degaard",
+              "position": 5,
+              "multiplier": 1,
+              "is_captain": false,
+              "is_vice_captain": false,
+              "live_points": 0
+            },
+            {
+              "element_id": 565,
+              "player": "M.Sangar\u00e9",
               "position": 6,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 399,
@@ -4440,7 +4337,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 3
+              "live_points": 0
             },
             {
               "element_id": 154,
@@ -4449,7 +4346,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
               "element_id": 368,
@@ -4458,7 +4355,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 10
             },
             {
               "element_id": 411,
@@ -4467,7 +4364,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 165,
@@ -4476,7 +4373,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": true,
-              "live_points": 1
+              "live_points": 0
             },
             {
               "element_id": 111,
@@ -4497,13 +4394,13 @@
               "live_points": 0
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 87,
+              "player": "Ajer",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 7
             },
             {
               "element_id": 277,
@@ -4512,7 +4409,7 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 8
             }
           ]
         },
@@ -4522,32 +4419,19 @@
           "team_name": "WhatEric?",
           "league_position": 8,
           "previous_league_position": 8,
-          "gameweek_points": 68,
-          "total_points": 782,
-          "overall_rank": 7531417,
-          "gameweek_rank": 5742789,
-          "points_on_bench": 1,
+          "gameweek_points": 39,
+          "total_points": 821,
+          "overall_rank": 7470657,
+          "gameweek_rank": 6998765,
+          "points_on_bench": 16,
           "transfers": 0,
           "transfer_cost": 0,
-          "team_value": 99.4,
+          "team_value": 99.5,
           "bank": 0.7,
           "active_chip": null,
           "captain": "Haaland",
           "vice_captain": "Calafiori",
-          "automatic_subs": [
-            {
-              "entry": 1283364,
-              "element_in": 328,
-              "element_out": 8,
-              "event": 16
-            },
-            {
-              "entry": 1283364,
-              "element_in": 259,
-              "element_out": 212,
-              "event": 16
-            }
-          ],
+          "automatic_subs": [],
           "squad": [
             {
               "element_id": 572,
@@ -4556,16 +4440,16 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 4
             },
             {
-              "element_id": 328,
-              "player": "Struijk",
+              "element_id": 8,
+              "player": "Calafiori",
               "position": 2,
               "multiplier": 1,
               "is_captain": false,
-              "is_vice_captain": false,
-              "live_points": 6
+              "is_vice_captain": true,
+              "live_points": 0
             },
             {
               "element_id": 115,
@@ -4574,7 +4458,7 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 14
+              "live_points": 10
             },
             {
               "element_id": 469,
@@ -4583,16 +4467,16 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
-              "element_id": 259,
-              "player": "Diop",
+              "element_id": 102,
+              "player": "Yarmoliuk",
               "position": 5,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 1
             },
             {
               "element_id": 154,
@@ -4601,34 +4485,34 @@
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
-              "element_id": 40,
-              "player": "Rogers",
+              "element_id": 212,
+              "player": "Hughes",
               "position": 7,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 2
+              "live_points": 0
             },
             {
-              "element_id": 426,
-              "player": "B.Fernandes",
+              "element_id": 40,
+              "player": "Rogers",
               "position": 8,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 15
+              "live_points": 0
             },
             {
-              "element_id": 102,
-              "player": "Yarmoliuk",
+              "element_id": 426,
+              "player": "B.Fernandes",
               "position": 9,
               "multiplier": 1,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 0
             },
             {
               "element_id": 411,
@@ -4637,7 +4521,7 @@
               "multiplier": 2,
               "is_captain": true,
               "is_vice_captain": false,
-              "live_points": 13
+              "live_points": 12
             },
             {
               "element_id": 464,
@@ -4655,25 +4539,25 @@
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 1
+              "live_points": 2
             },
             {
-              "element_id": 8,
-              "player": "Calafiori",
+              "element_id": 328,
+              "player": "Struijk",
               "position": 13,
               "multiplier": 0,
               "is_captain": false,
-              "is_vice_captain": true,
-              "live_points": 0
+              "is_vice_captain": false,
+              "live_points": 6
             },
             {
-              "element_id": 212,
-              "player": "Hughes",
+              "element_id": 259,
+              "player": "Diop",
               "position": 14,
               "multiplier": 0,
               "is_captain": false,
               "is_vice_captain": false,
-              "live_points": 0
+              "live_points": 8
             },
             {
               "element_id": 272,
@@ -4688,7 +4572,5 @@
         }
       ]
     }
-  ],
-  "finalised_at": "2026-12-26T10:31:03.335541+00:00",
-  "finalisation": "post-10:30 official FPL refresh"
+  ]
 }
