@@ -5488,7 +5488,7 @@
     },
     {
       "date": "2026-12-28",
-      "source": "automatic-overnight-snapshot",
+      "source": "automatic-morning-finalisation",
       "leagues": {
         "37546": {
           "league_name": "Sexy Pickford",
