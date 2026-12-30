@@ -5534,6 +5534,55 @@
           ]
         }
       }
+    },
+    {
+      "date": "2026-12-29",
+      "source": "automatic-overnight-snapshot",
+      "leagues": {
+        "37546": {
+          "league_name": "Sexy Pickford",
+          "leader_entry_id": 2387947,
+          "leader_manager": "Libby Masters",
+          "leader_team": "MoreCherkiMrChandler",
+          "leader_points": 1157,
+          "leader_overall_rank": 41170,
+          "leader_count": 2,
+          "leaders": [
+            {
+              "entry_id": 2387947,
+              "manager": "Libby Masters",
+              "team": "MoreCherkiMrChandler",
+              "points": 1157,
+              "overall_rank": 41170
+            },
+            {
+              "entry_id": 710691,
+              "manager": "Tim Part",
+              "team": "Partizan Idiot",
+              "points": 1157,
+              "overall_rank": 42087
+            }
+          ]
+        },
+        "118082": {
+          "league_name": "The Battle Continues...",
+          "leader_entry_id": 597770,
+          "leader_manager": "Daniel Richmond",
+          "leader_team": "Sound of the Tzolis",
+          "leader_points": 1151,
+          "leader_overall_rank": 56864,
+          "leader_count": 1,
+          "leaders": [
+            {
+              "entry_id": 597770,
+              "manager": "Daniel Richmond",
+              "team": "Sound of the Tzolis",
+              "points": 1151,
+              "overall_rank": 56864
+            }
+          ]
+        }
+      }
     }
   ],
   "days_top": {
@@ -5551,7 +5600,7 @@
         "longest_streak": 7
       },
       "710691": {
-        "days_top": 70,
+        "days_top": 71,
         "longest_streak": 20
       },
       "182007": {
@@ -5559,8 +5608,8 @@
         "longest_streak": 2
       },
       "2387947": {
-        "days_top": 28,
-        "longest_streak": 16
+        "days_top": 29,
+        "longest_streak": 17
       },
       "597770": {
         "days_top": 1,
@@ -5573,8 +5622,8 @@
         "longest_streak": 40
       },
       "597770": {
-        "days_top": 85,
-        "longest_streak": 32
+        "days_top": 86,
+        "longest_streak": 33
       },
       "2969751": {
         "days_top": 2,
