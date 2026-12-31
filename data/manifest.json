@@ -125,8 +125,9 @@
     "data/snapshots/2026-12-26.json",
     "data/snapshots/2026-12-27.json",
     "data/snapshots/2026-12-28.json",
-    "data/snapshots/2026-12-29.json"
+    "data/snapshots/2026-12-29.json",
+    "data/snapshots/2026-12-30.json"
   ],
   "latest": "data/latest.json",
-  "updated_at": "2026-12-30T02:16:14.843152+00:00"
+  "updated_at": "2026-12-31T02:16:10.968638+00:00"
 }
