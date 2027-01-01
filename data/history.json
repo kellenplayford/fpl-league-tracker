@@ -5625,6 +5625,48 @@
           ]
         }
       }
+    },
+    {
+      "date": "2026-12-31",
+      "source": "automatic-overnight-snapshot",
+      "leagues": {
+        "37546": {
+          "league_name": "Sexy Pickford",
+          "leader_entry_id": 2387947,
+          "leader_manager": "Libby Masters",
+          "leader_team": "MoreCherkiMrChandler",
+          "leader_points": 1235,
+          "leader_overall_rank": 12589,
+          "leader_count": 1,
+          "leaders": [
+            {
+              "entry_id": 2387947,
+              "manager": "Libby Masters",
+              "team": "MoreCherkiMrChandler",
+              "points": 1235,
+              "overall_rank": 12589
+            }
+          ]
+        },
+        "118082": {
+          "league_name": "The Battle Continues...",
+          "leader_entry_id": 597770,
+          "leader_manager": "Daniel Richmond",
+          "leader_team": "Sound of the Tzolis",
+          "leader_points": 1227,
+          "leader_overall_rank": 20486,
+          "leader_count": 1,
+          "leaders": [
+            {
+              "entry_id": 597770,
+              "manager": "Daniel Richmond",
+              "team": "Sound of the Tzolis",
+              "points": 1227,
+              "overall_rank": 20486
+            }
+          ]
+        }
+      }
     }
   ],
   "days_top": {
@@ -5650,8 +5692,8 @@
         "longest_streak": 2
       },
       "2387947": {
-        "days_top": 30,
-        "longest_streak": 18
+        "days_top": 31,
+        "longest_streak": 19
       },
       "597770": {
         "days_top": 1,
@@ -5664,8 +5706,8 @@
         "longest_streak": 40
       },
       "597770": {
-        "days_top": 87,
-        "longest_streak": 34
+        "days_top": 88,
+        "longest_streak": 35
       },
       "2969751": {
         "days_top": 2,
